@@ -1,0 +1,114 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: Option LS changed to 120.
+NOTE: Option PS changed to MAX.
+NOTE: Option OBS changed to 100.
+NOTE: DATA data3
+
+NOTE: Processing inline DATALINES (15 lines)
+
+NOTE: Read 15 rows from DATALINES.
+NOTE: Wrote data3 (15 rows, 17 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=data3
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 15 rows from data3.
+NOTE: Wrote data3 (15 rows, 17 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC REG data=data3
+
+NOTE: /opt/jenner/runtime/python-packages/statsmodels/regression/linear_model.py:1795: RuntimeWarning: divide by zero encountered in divide
+NOTE:   return 1 - (np.divide(self.nobs - self.k_constant, self.df_resid)
+NOTE: /opt/jenner/runtime/python-packages/statsmodels/regression/linear_model.py:1795: RuntimeWarning: invalid value encountered in scalar multiply
+NOTE:   return 1 - (np.divide(self.nobs - self.k_constant, self.df_resid)
+NOTE: /opt/jenner/runtime/python-packages/statsmodels/regression/linear_model.py:1717: RuntimeWarning: divide by zero encountered in scalar divide
+NOTE:   return np.dot(wresid, wresid) / self.df_resid
+NOTE: /opt/jenner/runtime/python-packages/statsmodels/regression/linear_model.py:1795: RuntimeWarning: divide by zero encountered in divide
+NOTE:   return 1 - (np.divide(self.nobs - self.k_constant, self.df_resid)
+NOTE: /opt/jenner/runtime/python-packages/statsmodels/regression/linear_model.py:1795: RuntimeWarning: invalid value encountered in scalar multiply
+NOTE:   return 1 - (np.divide(self.nobs - self.k_constant, self.df_resid)
+NOTE: /opt/jenner/runtime/python-packages/statsmodels/regression/linear_model.py:1717: RuntimeWarning: divide by zero encountered in scalar divide
+NOTE:   return np.dot(wresid, wresid) / self.df_resid
+NOTE: /opt/jenner/runtime/python-packages/statsmodels/regression/linear_model.py:1795: RuntimeWarning: divide by zero encountered in divide
+NOTE:   return 1 - (np.divide(self.nobs - self.k_constant, self.df_resid)
+NOTE: /opt/jenner/runtime/python-packages/statsmodels/regression/linear_model.py:1795: RuntimeWarning: invalid value encountered in scalar multiply
+NOTE:   return 1 - (np.divide(self.nobs - self.k_constant, self.df_resid)
+NOTE: /opt/jenner/runtime/python-packages/statsmodels/regression/linear_model.py:1717: RuntimeWarning: divide by zero encountered in scalar divide
+NOTE:   return np.dot(wresid, wresid) / self.df_resid
+NOTE: /opt/jenner/runtime/python-packages/statsmodels/regression/linear_model.py:1795: RuntimeWarning: divide by zero encountered in divide
+NOTE:   return 1 - (np.divide(self.nobs - self.k_constant, self.df_resid)
+NOTE: /opt/jenner/runtime/python-packages/statsmodels/regression/linear_model.py:1795: RuntimeWarning: invalid value encountered in scalar multiply
+NOTE:   return 1 - (np.divide(self.nobs - self.k_constant, self.df_resid)
+NOTE: /opt/jenner/runtime/python-packages/statsmodels/regression/linear_model.py:1717: RuntimeWarning: divide by zero encountered in scalar divide
+NOTE:   return np.dot(wresid, wresid) / self.df_resid
+NOTE: /opt/jenner/runtime/python-packages/statsmodels/regression/linear_model.py:1795: RuntimeWarning: divide by zero encountered in divide
+NOTE:   return 1 - (np.divide(self.nobs - self.k_constant, self.df_resid)
+NOTE: /opt/jenner/runtime/python-packages/statsmodels/regression/linear_model.py:1795: RuntimeWarning: invalid value encountered in scalar multiply
+NOTE:   return 1 - (np.divide(self.nobs - self.k_constant, self.df_resid)
+NOTE: /opt/jenner/runtime/python-packages/statsmodels/regression/linear_model.py:1717: RuntimeWarning: divide by zero encountered in scalar divide
+NOTE:   return np.dot(wresid, wresid) / self.df_resid
+NOTE: PROC REG: processed 5 job(s) in batch
+NOTE: ODS plot written: reg_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: reg_residual_histogram_panel.spec.json
+NOTE: ODS plot written: reg_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: reg_qq_plot.spec.json
+NOTE: PROC REG ODS Graphics generated.
+NOTE: ODS plot written: reg_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: reg_residual_histogram_panel.spec.json
+NOTE: ODS plot written: reg_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: reg_qq_plot.spec.json
+NOTE: PROC REG ODS Graphics generated.
+NOTE: ODS plot written: reg_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: reg_residual_histogram_panel.spec.json
+NOTE: ODS plot written: reg_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: reg_qq_plot.spec.json
+NOTE: PROC REG ODS Graphics generated.
+NOTE: ODS plot written: reg_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: reg_residual_histogram_panel.spec.json
+NOTE: ODS plot written: reg_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: reg_qq_plot.spec.json
+NOTE: PROC REG ODS Graphics generated.
+NOTE: ODS plot written: reg_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: reg_residual_histogram_panel.spec.json
+NOTE: ODS plot written: reg_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: reg_qq_plot.spec.json
+NOTE: PROC REG ODS Graphics generated.
+NOTE: OUTEST dataset Coeff written with 5 observations.
+NOTE: DATA Coeff
+
+
+NOTE: Read 5 rows from Coeff.
+NOTE: Wrote Coeff (5 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA data4
+
+
+NOTE: Read 15 rows from data3.
+NOTE: Wrote data4 (15 rows, 17 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table data5 created.
+NOTE: PROC SQL statement used.
+NOTE: DATA data5
+
+
+NOTE: Read 15 rows from data5.
+NOTE: Wrote data5 (15 rows, 28 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC PRINT data=data5
+
+NOTE: PROC PRINT completed: 10 observations printed, 7 variables

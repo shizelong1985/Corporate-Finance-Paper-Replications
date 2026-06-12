@@ -1,0 +1,44 @@
+Vote-for ratio and abnormal return by pass/fail status
+
+                                                  The MEANS Procedure
+
+                                                Analysis Variable : for
+
+        pass              N Obs           Mean        Std Dev        Minimum        Maximum
+        -----------------------------------------------------------------------------------
+        0                     6      0.4875000      0.0082158      0.4800000      0.4950000
+        1                     9      0.6266667      0.0926013      0.5100000      0.7200000
+        -----------------------------------------------------------------------------------
+
+                                               Analysis Variable : alpha1
+
+        pass              N Obs           Mean        Std Dev        Minimum        Maximum
+        -----------------------------------------------------------------------------------
+        0                     6      0.0200000      0.0107703      0.0090000      0.0380000
+        1                     9      0.0301111      0.0095190      0.0180000      0.0440000
+        -----------------------------------------------------------------------------------
+
+                                            Analysis Variable : expected_ret
+
+        pass              N Obs           Mean        Std Dev        Minimum        Maximum
+        -----------------------------------------------------------------------------------
+        0                     6      0.0000000      0.0000000      0.0000000      0.0000000
+        1                     9      0.0000000      0.0000000      0.0000000      0.0000000
+        -----------------------------------------------------------------------------------
+
+Sample observations: Cunat et al. vote-level data
+
+  Obs  TICKER  MEETINGDATE  VOTERESULT   FOR  PASS  FIVE  ALPHA1
+    1  AAPL      15MAR2010  Pass        0.65     1     0   0.042
+    2  AAPL      15MAR2010  Pass        0.65     1     0   0.031
+    3  AAPL      15MAR2010  Pass        0.65     1     0   0.018
+    4  GE        05JUN2010  Pass        0.51     1     1   0.033
+    5  GE        05JUN2010  Pass        0.51     1     1   0.044
+    6  GE        05JUN2010  Pass        0.51     1     1   0.019
+    7  IBM       10MAY2010  Fail        0.48     0     1   0.015
+    8  IBM       10MAY2010  Fail        0.48     0     1   0.022
+    9  IBM       10MAY2010  Fail        0.48     0     1   0.009
+   10  MSFT      20APR2010  Pass        0.72     1     0   0.028
+
+... 5 more observations (showing 10 of 15)
+

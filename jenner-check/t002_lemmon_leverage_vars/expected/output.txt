@@ -1,0 +1,73 @@
+Lemmon et al. (JF 2008) - Capital Structure Summary Statistics
+
+                                                  The MEANS Procedure
+
+ Variable             N           Mean         Median        Std Dev        Minimum        Maximum
+ -------------------------------------------------------------------------------------------------
+ Book_Leverage       15      0.2231165      0.2250000      0.0420166      0.1571429      0.2916667
+ Mkt_Leverage        15      0.1438061      0.1347826      0.0520833      0.0755365      0.2423077
+ Mkt_book            15      1.6483180      1.6102564      0.3155836      1.1818182      2.2000000
+ Profitability       15      0.1223832      0.1185185      0.0093470      0.1117647      0.1371429
+ Tangibility         15      0.2682035      0.2916667      0.0591991      0.1607143      0.3363636
+ Log_sales           15      6.2198535      6.2146081      0.4605747      5.4380793      6.8564620
+ -------------------------------------------------------------------------------------------------
+
+Lemmon et al. (JF 2008) - Capital Structure Summary Statistics
+
+                         The GLM Procedure                         
+                 Dependent Variable: book_leverage                 
+
+Source          DF  Sum of Squares  Mean Square   F Value    Pr > F
+--------  --------  --------------  -----------  --------  --------
+gvkey            5         0.77105      0.15421   7975.96    <.0001
+fyear            2         0.00023      0.00011      5.93    0.0263
+Error            8         0.00015      0.00002                    
+
+Root MSE           0.00440    R-Square            0.9998
+Adj R-Sq            0.9996
+
+Lemmon et al. (JF 2008) - Capital Structure Summary Statistics
+
+                         The GLM Procedure                         
+                 Dependent Variable: mkt_leverage                  
+
+Source          DF  Sum of Squares  Mean Square   F Value    Pr > F
+--------  --------  --------------  -----------  --------  --------
+gvkey            5         0.34784      0.06957   2362.08    <.0001
+fyear            2         0.00011      0.00005      1.86    0.2173
+Error            8         0.00024      0.00003                    
+
+Root MSE           0.00543    R-Square            0.9993
+Adj R-Sq            0.9987
+
+Leverage medians by Fama-French industry group
+
+                                                  The MEANS Procedure
+
+                                           Analysis Variable : Book_Leverage
+
+        ff38              N Obs         Median
+        --------------------------------------
+        4                     9      0.2415385
+        6                     3      0.2250000
+        7                     3      0.1666667
+        --------------------------------------
+
+                                            Analysis Variable : Mkt_Leverage
+
+        ff38              N Obs         Median
+        --------------------------------------
+        4                     9      0.1421569
+        6                     3      0.1333333
+        7                     3      0.0757576
+        --------------------------------------
+
+                                            Analysis Variable : Tangibility
+
+        ff38              N Obs         Median
+        --------------------------------------
+        4                     9      0.3000000
+        6                     3      0.2500000
+        7                     3      0.1666667
+        --------------------------------------
+
