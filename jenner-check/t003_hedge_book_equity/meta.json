@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_hedge_book_equity",
+  "source_file": "Institutional and Legal Context in Natural Experiments- 2020-10-23.sas",
+  "source_blob_sha": "",
+  "source_commit": "",
+  "tier": "real_data",
+  "notes": "Extracts the three book-equity computation methods (Daniel-Titman, Kayhan-Titman, Fama-French) and firm-characteristic variable construction (TobinQ, Leverage, ROA, CAPX ratio, Intangibility) from the Hedge Fund Activism replication. Mock 10-row Compustat-style annual firm panel substituted for WRDS compa.funda. The rsubmit WRDS blocks are omitted; PROC MEANS summary stats and time-series means run on the mock data."
+}

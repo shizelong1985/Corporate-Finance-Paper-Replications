@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_cunat_vote_ffreg",
+  "source_file": "Cunat et al (JF 2012) 2020-11-05.sas",
+  "source_blob_sha": "",
+  "source_commit": "",
+  "tier": "real_data",
+  "notes": "Extracts the vote-for ratio computation, Fama-French 3+MOM regression, and abnormal return estimation from Cunat et al. (JF 2012) replication. Mock 15-row ISS voting + CRSP return dataset substituted for WRDS data. The rsubmit/endrsubmit WRDS remote blocks are omitted; the local analytical logic (PROC REG by ticker/meetingdate, SQL merges, vote-window dummies) is preserved verbatim."
+}

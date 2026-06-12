@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_lemmon_leverage_vars",
+  "source_file": "Lemmon et al. (JF 2008) 2020-09-11.sas",
+  "source_blob_sha": "",
+  "source_commit": "",
+  "tier": "real_data",
+  "notes": "Extracts leverage ratio construction (Book_Leverage, Mkt_Leverage), firm size, profitability, tangibility variable definitions and the winsorize macro from Lemmon et al. (JF 2008) replication. Mock 15-row Compustat-style annual firm panel substituted for WRDS compa.funda. The rsubmit WRDS blocks are omitted; PROC GLM firm/year fixed-effects ANOVA and PROC MEANS summary stats run on the mock data."
+}

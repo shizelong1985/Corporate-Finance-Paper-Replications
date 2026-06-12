@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-06-12T01:00:00Z",
+  "_captured_run_id": "r_019eb95892a47121b2cfe91b4ef102bc",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "Read 15 rows from DATALINES.",
+    "Wrote data3 (15 rows, 17 columns).",
+    "PROC REG: processed 5 job(s) in batch",
+    "PROC SORT data=data3"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
